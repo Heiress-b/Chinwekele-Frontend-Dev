@@ -9,7 +9,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 export default function Myrouter () {
     return (
         <>
-            <BrowserRouter>
+            <BrowserRouter basename={import.meta.env.BASE_URL}>
                 <Routes>
                     <Route path='/' element ={<Myportfolio/>}></Route>
                     <Route path='/projects' element ={<Projects/>}></Route>
