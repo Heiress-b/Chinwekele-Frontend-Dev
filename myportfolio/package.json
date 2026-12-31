@@ -7,10 +7,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:github-pages": "vite build --base=/Chinwekele-Frontend-Dev/",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "start": "vite preview",
-    "predeploy": "npm run build",
+    "predeploy": "npm run build:github-pages",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
