@@ -1,13 +1,13 @@
 {
   "name": "success-ops-dev",
-  "homepage": "https://heiress-b.github.io/success-ops-dev",
+  "homepage": "https://heiress-b.github.io/Chinwekele-Frontend-Dev",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:github-pages": "vite build --base=/success-ops-dev/",
+    "build:github-pages": "vite build --base=/Chinwekele-Frontend-Dev/",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "start": "vite preview",

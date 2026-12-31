@@ -15,4 +15,4 @@ npm run dev
 npm run deploy
 ```
 
-The site is published on GitHub Pages and is accessible without a Vercel login.
+The site is published publicly on [GitHub Pages](https://heiress-b.github.io/Chinwekele-Frontend-Dev/) and is accessible without a Vercel login.
