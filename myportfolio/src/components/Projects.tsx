@@ -17,6 +17,7 @@ const projects: {
   result: string;
   icon: typeof Bot;
   visual: string;
+  liveUrl?: string;
 }[] = [
   {
     title: "Enterprise AI Operations Copilot",
@@ -63,15 +64,40 @@ const projects: {
     visual: "project-visual-support",
   },
   {
-    title: "Frontend SaaS & Admin Dashboards",
-    summary: "A responsive application interface that makes operational data and automation controls easy to understand.",
+    title: "Mondilla Connects Landing Page",
+    summary: "A polished responsive landing page for a digital services and technology company.",
     category: "Frontend",
-    stack: ["React", "TypeScript", "Tailwind", "Charts"],
-    problem: "Fragmented tooling",
-    solution: "A focused control center",
-    result: "Clearer daily workflows",
+    stack: ["React", "TypeScript", "Responsive UI"],
+    problem: "Weak digital first impression",
+    solution: "A clear, conversion-focused website",
+    result: "Professional online presence",
     icon: Code2,
     visual: "project-visual-dashboard",
+    liveUrl: "https://mondilla-connects-landing-page.vercel.app",
+  },
+  {
+    title: "HNG Color Matching Game",
+    summary: "An interactive browser game that tests speed and color recognition with instant feedback.",
+    category: "Frontend",
+    stack: ["React", "JavaScript", "CSS"],
+    problem: "A static game interface",
+    solution: "Interactive game states",
+    result: "Engaging, testable UX",
+    icon: Code2,
+    visual: "project-visual-dashboard",
+    liveUrl: "https://hng-stage1-intern-task.vercel.app",
+  },
+  {
+    title: "Chowdeck Landing Page Recreation",
+    summary: "A responsive recreation of a popular food delivery experience with careful visual and layout detail.",
+    category: "Frontend",
+    stack: ["HTML", "CSS", "JavaScript"],
+    problem: "Complex reference interface",
+    solution: "Faithful component recreation",
+    result: "Pixel-focused responsive build",
+    icon: Code2,
+    visual: "project-visual-dashboard",
+    liveUrl: "https://redesigning-chow-deck.vercel.app",
   },
 ];
 
@@ -125,7 +151,19 @@ export function Projects() {
                   <div className="project-visual-top">
                     <span className="visual-icon"><Icon size={17} /></span>
                     <span className="eyebrow">{project.category.toUpperCase()}</span>
+                    {project.liveUrl ? (
+                      <a
+                        aria-label={`View ${project.title} live`}
+                        className="project-arrow"
+                        href={project.liveUrl}
+                        rel="noreferrer"
+                        target="_blank"
+                      >
+                        <ArrowUpRight size={18} />
+                      </a>
+                    ) : (
                     <ArrowUpRight className="project-arrow" size={18} />
+                  )}
                   </div>
                   <div className="visual-art" aria-hidden="true">
                     <div className="visual-orb" />
@@ -140,7 +178,13 @@ export function Projects() {
                 </div>
                 <div className="project-content">
                   <div className="project-title-row">
-                    <h3>{project.title}</h3>
+                    <h3>
+                      {project.liveUrl ? (
+                        <a href={project.liveUrl} rel="noreferrer" target="_blank">
+                          {project.title}
+                        </a>
+                      ) : project.title}
+                    </h3>
                     <span className="category-chip">{project.category}</span>
                   </div>
                   <p>{project.summary}</p>

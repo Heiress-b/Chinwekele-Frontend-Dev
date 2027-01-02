@@ -907,6 +907,15 @@ summary:focus-visible {
   border-color: #3f3f46;
 }
 
+.project-title-row h3 a {
+  color: inherit;
+  transition: color 150ms ease;
+}
+
+.project-title-row h3 a:hover {
+  color: #93c5fd;
+}
+
 .project-visual {
   position: relative;
   height: 175px;
@@ -963,6 +972,17 @@ summary:focus-visible {
 .project-arrow {
   margin-left: auto;
   color: #71717a;
+  transition: color 150ms ease, transform 150ms ease;
+}
+
+a.project-arrow {
+  display: grid;
+  place-items: center;
+}
+
+a.project-arrow:hover {
+  color: #93c5fd;
+  transform: translate(2px, -2px);
 }
 
 .visual-art {
